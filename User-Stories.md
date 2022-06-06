@@ -22,135 +22,74 @@ Acceptance Criteria:
 - There will be a button to be able to submit a form.
 - Validations will occur if certain conditions are not met for creating a new user and log-in form.
 
-# 2. Servers
+# 2. Post
 
 ### Read
 
-- As a logged-in user, I will be shown a list of servers I have joined previously and the contents of the first server within the list.
-- As a logged-in user, I can explore all the public servers. 
+- As a logged-in user, I will be able to navigate to my own and public user profiles. 
 
 Acceptance Criteria:
 
-- I will have a button for each server that I have previously visited that will allow me to join.
-- I will have access to a button that will allow me to explore all public servers.
-- I will be able to join any public servers by clicking a button in the explore page.
-
+- I will have a button for my own user profiles.
+- I will have access to public profiles if seen within the news feed.
 
 ### Create
 
-- As a logged-in user, I can create a new server. 
+- As a logged-in user, I will already have a user profile upon account creation. 
 
 Acceptance Criteria:
 
-- I will have a button that will allow me to create a new server.
+- I will have to sign up for a new account.
 
 ### Update
 
-- As a logged-in owner, I will be able to remove the users from the server.
-- As a logged-in owner, I will be able to change the name of the server.
-- As a logged-in user in the server, I will be able to leave the server.
-
+- As a logged-in user, I will be able to add additional information about myself to my own user profile.
 
 Acceptance Criteria:
 
-- I will have a button to bring up a form the change the server name/banner. 
-- I will have a button that will allow me to leave the server. 
-- If authorized, I will have a button to remove a user from the server.
+- I will have a button to bring up a form to update the user profile. 
+- I will have a button that will submit the form to update the user profile.
 
 ### Delete
 
-- As a logged-in owner of the server, I will be able to delete the server and all of its contents. 
+- As a logged-in user, .
 
 Acceptance Criteria:
 
 - If authorized, I will have a button that will allow me to delete my server. This button should prompt me to confirm my delete.
 
-# 3. Channels
+# 4. User Profiles
 
 ### Read
 
-- As a logged-in user, I will be shown a list of channels within a server I have selected.
-- As a logged-in user, I will have access to all the channels.
+- As a logged-in user, I will be able to navigate to my own and public user profiles. 
 
 Acceptance Criteria:
 
-- I will have access to view all of the channels within a server.
+- I will have a button for my own user profiles.
+- I will have access to public profiles if seen within the news feed.
 
 ### Create
 
-- As a logged-in owner, I can create a new channel. 
+- As a logged-in user, I will already have a user profile upon account creation. 
 
 Acceptance Criteria:
 
-- I will have a button that will allow me to create a new channel.
+- I will have to sign up for a new account.
 
 ### Update
 
-- As a logged-in owner, I will be able to change the name of the channel.
+- As a logged-in user, I will be able to add additional information about myself to my own user profile.
 
 Acceptance Criteria:
 
-- I will have a button to bring up a form to change the channel name. 
+- I will have a button to bring up a form to update the user profile. 
+- I will have a button that will submit the form to update the user profile.
 
 ### Delete
 
-- As a logged-in owner of the channel, I will be able to delete the channel and all of its contents. 
+- As a logged-in user, .
 
 Acceptance Criteria:
 
-- If authorized, I will have a button that will allow me to delete my channel. This button should prompt me to confirm my delete.
-
-# 4. Live messaging
-
-### Read
-
-- As an active server member, I can view messages from a specific channel
-
-Acceptance Criteria:
-
-- I will be able to click on a channel to enter, allowing me to view all the contents of that channel.
-
-### Create
-
-- As an active server member, I will be able to input a text to send a message. 
-
-Acceptance Criteria:
-
-- I will be able to enter a message and click a button or press the return key.
-
-### Delete
-
-- As the owner of the message, I will be able to delete my messages.
-
-Acceptance Criteria:
-
-- I will be able to click on a button and delete my messages.
-
-# 5. Direct messaging
-
-### Read
-
-- As a logged-in user, I will have access my direct messaging inbox.
-- As a logged-in user, I will have a list of conversations from users.
-
-Acceptance Criteria:
-
-- I will have a button that navigates me to my inbox.
-- I will be able to click on a specific user to view our conversation.  
-
-### Create
-
-- As a logged-in user, I can search for another user and send a direct message to the user.
-
-Acceptance Criteria:
-
-- I will be able to enter a username in a input field to filter all the users. 
-- I will be able to click a button next to that user's name that will allow me to send a message to the user. 
-
-### Delete
-
-- As the owner of the message, I will be able to delete my direct messages.
-
-Acceptance Criteria:
-
-- I will be able to click on a button and delete my messages.
+- If authorized, I will have a button that will allow me to delete my server. This button should prompt me to confirm my delete.
