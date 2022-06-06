@@ -7,16 +7,16 @@
 ## 2. Hosting on Heroku
 Placeholder
 ## 3. User Profiles
-* Logged-in users can create their profile.
+* Logged-in users can create their profiles.
 * All users will be able to edit additional descriptions of themselves in a user profile.
 ## 4. Friends
 * All users can request adding a friend.
-* All users can accept or decline adding a friend.
+* All users can accept or decline to add a friend.
 ## 5. News Feed
 * All users will be able to see feeds from friends.
 * All users will be able to create, edit and delete their own feed.
 ## 6. Comments
-* All users will be able to create, edit, and delete comments on friends feed.
-BONUS
+* All users will be able to create, edit, and delete comments on friends' feeds.
+## BONUS
 ## 7. Direct Messages
 * All users will be able to create a conversation with a friend.
