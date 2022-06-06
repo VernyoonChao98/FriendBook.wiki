@@ -17,6 +17,6 @@ Placeholder
 * All users will be able to create, edit and delete their own feed.
 ## 6. Comments
 * All users will be able to create, edit, and delete comments on friends' feeds.
-## BONUS
+# BONUS
 ## 7. Direct Messages
 * All users will be able to create a conversation with a friend.
