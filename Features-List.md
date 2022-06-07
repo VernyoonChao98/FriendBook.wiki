@@ -20,3 +20,5 @@ Placeholder
 # BONUS
 ## 7. Direct Messages
 * All users will be able to create a conversation with a friend.
+## 8. Websocket
+## 9. AWS Image Upload
