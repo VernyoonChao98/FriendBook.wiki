@@ -132,7 +132,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- I will be able to navigate to my page and see a list of friends.
+- I will be able to navigate to my page and see a list of friends and friend requests.
 
 ### Create
 
