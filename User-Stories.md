@@ -77,7 +77,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 - I will have a button to bring up a form to edit a certain post. 
-- I will have a button that will submit the form to update the user profile.
+- I will have a button that will submit the form to update the post.
 
 ### Delete
 
