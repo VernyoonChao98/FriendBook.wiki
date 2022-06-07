@@ -6,14 +6,14 @@
 * Logged out users are directed to the main home/splash page.
 ## 2. Hosting on Heroku
 Placeholder
-## 3. Posts
-* All users will be able to see posts from all users.
-* All users will be able to create, edit and delete their own posts.
-## 4. Comments
-* All users will be able to create, edit, and delete comments on posts.
-## 5. User Profiles
+## 3. User Profiles
 * New users will have their own profile upon account sign-up.
 * All users will be able to edit additional descriptions of themselves in a user profile.
+## 4. Posts
+* All users will be able to see posts from other users.
+* All users will be able to create, edit and delete their own posts.
+## 5. Comments
+* All users will be able to create, edit, and delete comments on posts.
 ## 6. Friends
 * All users can request adding a friend.
 * All users can accept or decline to add a friend.
