@@ -31,7 +31,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- I will have a button to view my own user profile.
+- I will have a button to navigate me to view my own user profile.
 - I will have access to other profiles by clicking their names on their posts on the home page.
 
 ### Create
