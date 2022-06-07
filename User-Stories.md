@@ -148,7 +148,6 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- I will be able to navigate to a page to see all my friends and friend request. 
 - I will also have a button on the pending friend requests to cancel the request.
 
 ### Delete
